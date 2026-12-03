@@ -16,6 +16,11 @@
 </p>
 
 <p align="center">
+  <b>Official website and download: <a href="https://padrail.xyz">padrail.xyz</a></b><br>
+  Padrail is only distributed from padrail.xyz and this GitHub page.
+</p>
+
+<p align="center">
   <img src="assets/demo-tabs.gif" width="720" alt="Sliding along the top edge switches Safari tabs">
 </p>
 
