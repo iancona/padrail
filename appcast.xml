@@ -3,6 +3,23 @@
     <channel>
         <title>Padrail</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Thu, 17 Dec 2026 17:12:41 +0100</pubDate>
+            <link>https://padrail.xyz</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Padrail 1.3</h3>
+<ul>
+  <li><b>Clipboard history on the top edge.</b> Slide along the top of the trackpad and what you copied drops out of the notch: text, links, photos and files. Lift your finger to paste, slide back to change your mind.</li>
+  <li>If you never changed what the edges do, the top edge now opens your clipboard history. To go back, open Settings and set the top edge to "Adapts to the app". Edges you already set stay as they are.</li>
+  <li>Your copies stay on this Mac, encrypted. Choose how long to keep them, leave images out, or clear everything in Settings. Copies that password managers mark as private are skipped.</li>
+  <li>A palm resting on the trackpad no longer changes the volume or brightness.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/iancona/padrail/releases/download/v1.3.0/Padrail.dmg" length="2641493" type="application/octet-stream" sparkle:edSignature="RJN+Sxa7LrXythH8i4Vt9dS8hXqGQEmxplH6CUVcL8jB4BmJV4/qxqrQ410Q/8McafPX3vCRnPd2VWhOadd8Ag=="/>
+        </item>
+        <item>
             <title>1.2.4</title>
             <pubDate>Wed, 11 Nov 2026 14:50:41 +0100</pubDate>
             <link>https://padrail.xyz</link>
@@ -35,23 +52,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/iancona/padrail/releases/download/v1.2.3/Padrail.dmg" length="2261543" type="application/octet-stream" sparkle:edSignature="yr71jugzSyxTiaWRR7PiTB7dWnQphJe0SCMSd/XU0fd/bw9ZVVITf1cdSKn5iSbLPDeMDTascPh95hv3Mm16BQ=="/>
-        </item>
-        <item>
-            <title>1.2.2</title>
-            <pubDate>Mon, 09 Nov 2026 16:33:11 +0100</pubDate>
-            <link>https://padrail.xyz</link>
-            <sparkle:criticalUpdate sparkle:version="4"/>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Padrail 1.2.2</h3>
-<ul>
-  <li>Send feedback right from the menu bar or from Settings, and the website link in Settings is now clickable.</li>
-  <li>The edges ignore you while you type, so brushing the trackpad with your palm no longer changes the volume. You can switch it off in Settings.</li>
-  <li>After each update a notification tells you what's new, and now and then Padrail can show a short announcement, at most one a day.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/iancona/padrail/releases/download/v1.2.2/Padrail.dmg" length="2261438" type="application/octet-stream" sparkle:edSignature="3B/VEp4BebIRh+GjAjCP/RVY/yoqhYVQcoQBzJf2Arj/HhmSB45qnHqk18lAnJMm867a6Nyai+k4o2bRoj6MAg=="/>
         </item>
     </channel>
 </rss>
